@@ -1,0 +1,86 @@
+# ========================================
+# Visual Studio
+# ========================================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ========================================
+# Build Directories
+# ========================================
+[Dd]ebug/
+[Rr]elease/
+[Rr]elWithDebInfo/
+[Mm]inSizeRel/
+x64/
+x86/
+Win32/
+[Bb]uild/
+[Bb]in/
+[Oo]ut/
+
+# ========================================
+# C++ Build Files
+# ========================================
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.pch
+*.idb
+*.ipch
+*.tlog
+*.lastbuildstate
+*.iobj
+*.ipdb
+*.res
+*.o
+
+# ========================================
+# Visual Studio Cache
+# ========================================
+*.VC.db
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+*.opendb
+
+# ========================================
+# CMake
+# ========================================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+
+# ========================================
+# Other IDE
+# ========================================
+.idea/
+.vscode/
+
+# ========================================
+# OS
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Temporary Files
+# ========================================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# External Libraries
+/include/
+/lib/
+/libs/
+*.dll
+*.lib
